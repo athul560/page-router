@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { useCart } from "../pages/context/CartContext";
-import { ShoppingCart } from "lucide-react"; // install: npm install lucide-react
+import { useCart } from "../context/CartContext";
+import { ShoppingCart } from "lucide-react"; 
 
 export default function Navbar() {
   const { cart } = useCart();
@@ -17,7 +17,7 @@ export default function Navbar() {
         <Link href="/about">About Us</Link>
         <Link href="/contact">Contact</Link>
 
-        {/* Cart with icon and count */}
+        
         <Link href="/cart" className="relative flex items-center">
           <ShoppingCart size={22} />
           {totalQty > 0 && (

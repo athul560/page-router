@@ -4,7 +4,7 @@ interface Product {
   id: number;
   title: string;
   price: number;
-  images: string[]; // dummyjson.com provides `images` array
+  images: string[]; 
 }
 
 interface ProductCardProps {
@@ -22,7 +22,6 @@ export default function ProductCard({ product }: ProductCardProps) {
       <h3 className="mt-2 font-semibold">{product.title}</h3>
       <p className="text-blue-600 font-bold">${product.price}</p>
 
-      {/* ✅ Link styled as a button */}
       <Link
         href={`/products/${product.id}`}
         className="mt-2 bg-blue-600 text-white px-4 py-2 rounded inline-block text-center"

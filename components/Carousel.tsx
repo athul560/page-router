@@ -1,5 +1,5 @@
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Pagination, Navigation } from "swiper/modules"; // import modules
+import { Autoplay, Pagination, Navigation } from "swiper/modules"; 
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
@@ -16,7 +16,7 @@ export default function Carousel() {
       }}
       pagination={{ clickable: true }}
       navigation={true}
-      modules={[Autoplay, Pagination, Navigation]} // register modules here
+      modules={[Autoplay, Pagination, Navigation]} 
       className="rounded-lg"
     >
       <SwiperSlide>

@@ -1,5 +1,6 @@
+import Image from "next/image";
 import Layout from "../components/Layout";
-import { useCart } from "./context/CartContext";
+import { useCart } from "../context/CartContext";
 
 export default function CartPage() {
   const { cart, removeFromCart, clearCart, increaseQty, decreaseQty } = useCart();
@@ -27,7 +28,7 @@ export default function CartPage() {
                     <h3 className="font-semibold">{item.title}</h3>
                     <p>${item.price}</p>
 
-                    {/* Quantity controls */}
+                    
                     <div className="flex items-center space-x-2 mt-2">
                       <button
                         onClick={() => decreaseQty(item.id)}

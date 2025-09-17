@@ -1,6 +1,6 @@
 import { GetServerSideProps } from "next";
 import Layout from "../../components/Layout";
-import { useCart } from "../context/CartContext";
+import { useCart } from "../../context/CartContext";
 
 interface ProductDetailProps {
   product: {
